@@ -140,3 +140,5 @@ Available transaction types:
 ## ⚠️ Disclaimer
 
 This tool is for educational purposes only. Ensure you comply with the website's terms of service and local regulations when scraping data.
+
+Congratz you found me.
